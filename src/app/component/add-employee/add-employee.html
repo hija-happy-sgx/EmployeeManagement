@@ -1,0 +1,12 @@
+<div class="addemployee">
+  <div class="container">
+    <input type="text" placeholder="Enter Employee ID" [(ngModel)]="employee.Id" name="id" />
+    <input type="text" placeholder="Enter Employee Name" [(ngModel)]="employee.Name" name="name" />
+    <input type="email" placeholder="Enter Employee Email" [(ngModel)]="employee.Email" name="email" />
+    <input type="text" placeholder="Enter Employee Department" [(ngModel)]="employee.Department" name="department" />
+
+    <button class="create btn" type="button" (click)="createEmployee()">Create</button>
+    <button class="update btn" type="button" (click)="updateEmployee()">Update</button>
+    <button class="delete btn" type="button" (click)="deleteEmployee()">Delete</button>
+  </div>
+</div>

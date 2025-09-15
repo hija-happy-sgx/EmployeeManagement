@@ -1,0 +1,10 @@
+<h2>Employee List</h2>
+
+<ul class="employee-list">
+  <li *ngFor="let emp of employees" class="employee-item">
+    <div><strong>ID:</strong> {{ emp.Id }}</div>
+    <div><strong>Name:</strong> {{ emp.Name }}</div>
+    <div><strong>Email:</strong> {{ emp.Email }}</div>
+    <div><strong>Department:</strong> {{ emp.Department }}</div>
+  </li>
+</ul>
